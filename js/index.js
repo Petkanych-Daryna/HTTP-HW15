@@ -1,8 +1,4 @@
-import debounce from 'lodash.debounce';
-import fetchCountries from './fetchCountries.js';
-import { alert, notice, error } from '@pnotify/core';
-import '@pnotify/core/dist/PNotify.css';
-import '@pnotify/core/dist/BrightTheme.css';
+
 
 
 const input = document.querySelector('#search-input');
